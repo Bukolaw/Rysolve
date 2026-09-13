@@ -1,3 +1,5 @@
+import 'dart:io';
+
 import 'package:google_mobile_ads/google_mobile_ads.dart';
 import 'package:awesome_dialog/awesome_dialog.dart';
 import 'package:awesome_notifications/awesome_notifications.dart';
@@ -33,7 +35,9 @@ class _HabitsScreenState extends State<HabitsScreen> {
   void initState() {
     super.initState();
         _bannerAd = BannerAd(
-          adUnitId: 'ca-app-pub-3940256099942544/6300978111',
+          adUnitId: Platform.isIOS
+              ? 'ca-app-pub-2795494481786057/7271036185'
+              : 'ca-app-pub-2795494481786057/6006401452',
           request: const AdRequest(),
           size: AdSize.banner,
           listener: BannerAdListener(
