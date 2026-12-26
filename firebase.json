@@ -1,0 +1,47 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "rysolve-app-2026",
+          "appId": "1:261034992845:android:61c9b571b4291661503584",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "rysolve-app-2026",
+          "configurations": {
+            "android": "1:261034992845:android:61c9b571b4291661503584",
+            "ios": "1:261034992845:ios:30281d2a98090013503584"
+          }
+        }
+      },
+      "ios": {
+        "default": {
+          "projectId": "rysolve-app-2026",
+          "appId": "1:261034992845:ios:30281d2a98090013503584",
+          "uploadDebugSymbols": false,
+          "fileOutput": "ios/Runner/GoogleService-Info.plist"
+        }
+      }
+    }
+  },
+  "functions": [
+    {
+      "source": "functions",
+      "codebase": "default",
+      "disallowLegacyRuntimeConfig": true,
+      "ignore": [
+        "node_modules",
+        ".git",
+        "firebase-debug.log",
+        "firebase-debug.*.log",
+        "*.local"
+      ],
+      "predeploy": [
+        "npm --prefix \"$RESOURCE_DIR\" run build"
+      ]
+    }
+  ]
+}
